@@ -1,0 +1,98 @@
+13:23:36:094 (00018344) > [Startup] Marvel's Spider-Man: Miles Morales
+13:23:36:094 (00018344) > [Startup] ==============
+13:23:36:094 (00018344) > [Startup] 
+13:23:36:094 (00018344) > [Startup] Build: v1.1116.0.0
+13:23:36:094 (00018344) > [Startup] Windows 11.0 (build 26100)
+13:23:36:094 (00018344) > [Startup] Distribution platform: Steam
+13:23:36:094 (00018344) > [Startup] Game directory: C:\Users\<username>\Documents\Marvel's Spider-Man Miles Morales\
+13:23:36:094 (00018344) > [Startup] Working directory: E:\ \games\Marvel’s Spider-Man - Miles Morales
+13:23:36:096 (00018344) > [Startup] Run ID: 5130-D433-7647-01A2
+13:23:36:096 (00018344) > [Startup] 
+13:23:36:096 (00018344) > [Startup] Memory statistics:
+13:23:36:096 (00018344) > [Startup]   Total RAM = 7.7 GB (7909 MB)
+13:23:36:096 (00018344) > [Startup]   Avail RAM = 4.2 GB (4328 MB)
+13:23:36:096 (00018344) > [Startup]   Total virtual memory = 131072.0 GB (134217727 MB)
+13:23:36:096 (00018344) > [Startup]   Avail virtual memory = 131062.5 GB (134208022 MB)
+13:23:36:096 (00018344) > [Startup]   Total page file = 9.6 GB (9829 MB)
+13:23:36:096 (00018344) > [Startup]   Avail page file = 3.3 GB (3330 MB)
+13:23:36:096 (00018344) > [Startup] 
+13:23:36:096 (00018344) > [NxApp] PreInit
+13:23:36:096 (00018344) > [SwapChain] Initializing...
+13:23:36:096 (00018344) > [DXGI] Initializing...
+13:23:37:038 (00018344) > [NxApp] No DLSSG support - streamline disabled
+13:23:37:038 (00018344) > [NxApp] Streamline could not be initialized.
+13:23:37:039 (00018344) > [DXGI] Successfully initialized.
+13:23:37:039 (00018344) > [Render] Enumerating adapters:
+13:23:37:039 (00018344) > [Render] 	Adapter 0:
+13:23:37:039 (00018344) > [Monitor] 		Description             : NVIDIA GeForce MX250
+13:23:37:039 (00018344) > [Monitor] 		Vendor                  : nVidia (10de)
+13:23:37:039 (00018344) > [Monitor] 		Device                  : 1d13
+13:23:37:039 (00018344) > [Monitor] 		Sub system              : 13451025
+13:23:37:039 (00018344) > [Monitor] 		Revision                : 161
+13:23:37:039 (00018344) > [Monitor] 		Dedicated Video Memory  : 1968 MB
+13:23:37:039 (00018344) > [Monitor] 		Dedicated System Memory : 0000 MB
+13:23:37:039 (00018344) > [Monitor] 		Shared System Memory    : 3954 MB
+13:23:37:039 (00018344) > [Monitor] 
+13:23:37:039 (00018344) > [Render] Loading NVAPI...
+13:23:37:041 (00018344) > [Render] Done loading NVAPI
+13:23:37:041 (00018344) > [Render] 	Adapter 1:
+13:23:37:041 (00018344) > [Monitor] 		Description             : Microsoft Basic Render Driver
+13:23:37:041 (00018344) > [Monitor] 		Vendor                  : Unknown (1414)
+13:23:37:041 (00018344) > [Monitor] 		Device                  : 8c
+13:23:37:041 (00018344) > [Monitor] 		Sub system              : 0
+13:23:37:041 (00018344) > [Monitor] 		Revision                : 0
+13:23:37:041 (00018344) > [Monitor] 		Dedicated Video Memory  : 0000 MB
+13:23:37:041 (00018344) > [Monitor] 		Dedicated System Memory : 0000 MB
+13:23:37:041 (00018344) > [Monitor] 		Shared System Memory    : 3954 MB
+13:23:37:041 (00018344) > [Monitor] 
+13:23:37:042 (00018344) > [Render] 	Adapter 2:
+13:23:37:042 (00018344) > [Monitor] 		Description             : Microsoft Basic Render Driver
+13:23:37:042 (00018344) > [Monitor] 		Vendor                  : Unknown (1414)
+13:23:37:042 (00018344) > [Monitor] 		Device                  : 8c
+13:23:37:042 (00018344) > [Monitor] 		Sub system              : 0
+13:23:37:042 (00018344) > [Monitor] 		Revision                : 0
+13:23:37:042 (00018344) > [Monitor] 		Dedicated Video Memory  : 0000 MB
+13:23:37:042 (00018344) > [Monitor] 		Dedicated System Memory : 0000 MB
+13:23:37:042 (00018344) > [Monitor] 		Shared System Memory    : 3954 MB
+13:23:37:042 (00018344) > [Monitor] 
+13:23:37:042 (00018344) > [Render] Enumerating monitors:
+13:23:37:042 (00018344) > [Render] 	Monitor 0: handle = 0000000000010001, aspect = 1.77, rounded aspect = 1.78
+13:23:37:042 (00018344) > [Render] 
+13:23:37:043 (00018344) > [Render] 	Monitor handle = 0000000000010001, pixel aspect ratio = 1.00
+13:23:37:043 (00018344) > [SwapChain] Successfully initialized.
+13:23:37:043 (00018344) > [Render] Enumerating Display Modes:
+13:23:37:043 (00018344) > [Render] Querying NVAPI for Surround modes
+13:23:37:043 (00018344) > [Render] NvAPI_DISP_GetGDIPrimaryDisplayId returned NVAPI_NVIDIA_DEVICE_NOT_FOUND (fffffffa)
+
+13:23:37:043 (00018344) > [Render] 	Monitor '1 (NVIDIA GeForce MX250(1))' (0000000000010001):
+13:23:37:043 (00018344) > [Render] 		- Mode  0 : 1920 x 1080 @  64 Hz, stereo = 0, hdr = 0
+13:23:37:043 (00018344) > [Render] ***** Additional Monitor Output Info *****
+13:23:37:043 (00018344) > [Render] 		BitsPerColor: 8
+13:23:37:043 (00018344) > [Render] 		Primaries: R=0.6396;0.3301  G=0.2998;0.5996  B=0.1504;0.0596  White-Point=0.3125;0.3291
+13:23:37:043 (00018344) > [Render] 		HDR: No (Color Space: DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709)
+13:23:37:043 (00018344) > [Render] 		Luminance: Min=0.5000 Max=270.0000 MaxFullFrame=270.0000
+13:23:37:043 (00018344) > [Render] ******************************************
+13:23:37:043 (00018344) > [Render] 
+13:23:37:428 (00018344) > [NxApp] RAY TRACING DISABLED: No Ray Tracing support detected
+13:23:38:776 (00018344) > [D3D] Max supported feature level: 11.0
+13:23:38:776 (00018344) > [Render] Disabled D3D12 experimentals
+13:23:39:011 (00018344) > [Render] VMEM Budget: 1673 MB
+13:23:39:011 (00018344) > [Render] VMEM Avaialbe: 1667 MB
+13:23:39:011 (00018344) > [Render] GPU node count: 1
+13:23:39:036 (00018344) > [NxApp] PreInit successful.
+13:23:41:467 (00018344) > [NxUpscaler] DLSS init, code = 0xbad00001, info: NVSDK_NGX_Result_FAIL_FeatureNotSupported
+13:23:47:367 (00018344) > [NxUpscaler] XeSS init, code = 0
+13:23:47:653 (00018344) > [NxApp] Querying GPU Driver Info...
+13:23:47:653 (00018344) > [NxApp] Enumerating available display adapters:
+13:23:47:664 (00018344) > [NxApp] 		NVIDIA GeForce MX250 (active)
+13:23:47:664 (00018344) > [NxApp] 		Microsoft Basic Display Adapter
+13:23:47:664 (00018344) > [NxApp] Successfully found GPU Driver Info
+13:23:52:577 (00018344) > [NxApp] Destroying
+13:23:52:602 (00018344) > [DXGI] Destroyed swapchain.
+13:23:52:602 (00018344) > [SwapChain] Destroyed.
+13:23:52:602 (00018344) > [SwapChain] Released.
+13:23:52:602 (00018344) > [Render] Unloading NVAPI
+13:23:52:603 (00018344) > [Render] Done unloading NVAPI
+13:23:52:603 (00018344) > [DXGI] Destroyed swapchain.
+13:23:52:603 (00018344) > [DXGI] Released.
+--- NIXXES log closed ---
